@@ -3,8 +3,8 @@
 <h2> Here are my Game development projects:</h2>
 
 - <b>Personal projects</b>
-  - [Infinity Dungeon (Unity 2D)](https://github.com/joshmadakor1/Algorithms-Practice)
-  - [Tree Cutting Simulator (Unity 3D)](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Infinity Dungeon (Unity 2D)](https://github.com/Dogmuncher32/InfinityDungeonV3)
+  - [Tree Cutting Simulator (Unity 3D)](https://github.com/Dogmuncher32/Tree-Cutting-Simulator)
 - <b>University Projects</b>
   - [Snake Platformer (Unity 2D)](https://github.com/joshmadakor1/Algorithms-Practice)
   - [Space Shoot 'em Up (Unity 2D)](https://github.com/joshmadakor1/Algorithms-Practice)
