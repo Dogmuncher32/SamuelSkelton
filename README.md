@@ -1,6 +1,6 @@
-<h1>Hi, My name is Sam <br/><a>Programmer and Game Developer</a></h1>
+<h1>Hi, My name is Sam!! <br/><a>Programmer and Game Developer</a></h1>
 
-<h2>Here are my Game development projects:👨‍💻</h2>
+<h2> Here are my Game development projects:</h2>
 
 - <b>Personal projects</b>
   - [Infinity Dungeon (Unity 2D)](https://github.com/joshmadakor1/Algorithms-Practice)
@@ -14,19 +14,16 @@
   - [Shade circuit (Unity 3D, blockout level)](https://github.com/joshmadakor1/Algorithms-Practice)
   - [SideScroller Shooter (Monogame)](https://github.com/joshmadakor1/Algorithms-Practice)
 
-<h2>📺 Popular YouTube Videos</h2>
+<h2> About me!</h2>
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+- [What am I currently working on] My tree cutting simulator is just the demo of the game, I am regularly adding to it and hope to finish it in the next few months
+- [What am I currently trying to learn] I'm studying C++ in my free time and want to try using Vulcan over my placement year
 
-<h2> 🤳 Connect with me:</h2>
+<h2> Connect with me:</h2>
 
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[linkedin]: https://linkedin.com/in/joshmadakor
+<a href="https://www.linkedin.com/in/YOUR-USERNAME">
+  <img src="https://cdn.simpleicons.org/linkedin/000000" alt="LinkedIn" width="30" height="30" />
+</a>
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
